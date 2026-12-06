@@ -1,0 +1,12 @@
+# Ignore Python virtual environment
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Logs e arquivos temporários
+*.log
+
+#DS Store
+.DS_Store

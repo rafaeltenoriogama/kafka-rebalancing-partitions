@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "partitions": [
+    {
+      "topic": "topic-5",
+      "partition": 0,
+      "replicas": [4],
+      "log_dirs": ["any"]
+    },
+    {
+      "topic": "topic-1",
+      "partition": 0,
+      "replicas": [2, 1, 4],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-1",
+      "partition": 1,
+      "replicas": [4, 2, 1],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-1",
+      "partition": 2,
+      "replicas": [1, 4, 2],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-2",
+      "partition": 0,
+      "replicas": [1, 2, 4],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-2",
+      "partition": 1,
+      "replicas": [2, 4, 1],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-2",
+      "partition": 2,
+      "replicas": [4, 1, 2],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-3",
+      "partition": 0,
+      "replicas": [4, 2, 1],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-3",
+      "partition": 1,
+      "replicas": [1, 4, 2],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-3",
+      "partition": 2,
+      "replicas": [2, 1, 4],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-4",
+      "partition": 0,
+      "replicas": [2, 4, 1],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-4",
+      "partition": 1,
+      "replicas": [4, 1, 2],
+      "log_dirs": ["any", "any", "any"]
+    },
+    {
+      "topic": "topic-4",
+      "partition": 2,
+      "replicas": [1, 2, 4],
+      "log_dirs": ["any", "any", "any"]
+    }
+  ]
+}
+
